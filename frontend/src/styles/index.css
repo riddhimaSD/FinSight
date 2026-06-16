@@ -1,0 +1,110 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+:root {
+  --bg-page: #F4F6FF;
+  --bg-panel: #FFFFFF;
+  --bg-panel-trans: rgba(255, 255, 255, 0.95);
+  --border-light: #E2E4F0;
+  --text-main: #0D0F1E;
+  --text-sub: #4B5263;
+  --text-muted: #6B7293;
+}
+
+[data-theme='dark'], .dark {
+  --bg-page: #0F111A;
+  --bg-panel: #161925;
+  --bg-panel-trans: rgba(22, 25, 37, 0.95);
+  --border-light: #262B3D;
+  --text-main: #F4F6FF;
+  --text-sub: #9CA3AF;
+  --text-muted: #6B7293;
+}
+
+/* Global light/dark theme for FinSight */
+html, body {
+  background: var(--bg-page);
+  color: var(--text-main);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(124, 58, 237, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(124, 58, 237, 0.4);
+}
+
+/* Range input styling */
+input[type="range"] {
+  -webkit-appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(124, 58, 237, 0.15);
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #7C3AED;
+  cursor: pointer;
+  box-shadow: 0 0 8px rgba(124, 58, 237, 0.4);
+  transition: box-shadow 0.2s;
+}
+input[type="range"]::-webkit-slider-thumb:hover {
+  box-shadow: 0 0 14px rgba(124, 58, 237, 0.65);
+}
+
+/* Textarea placeholder */
+textarea::placeholder {
+  color: rgba(75, 82, 99, 0.45);
+}
+
+textarea:focus {
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.18);
+}
+
+/* No ring on buttons */
+button:focus {
+  outline: none;
+}
+
+/* Prevent text selection during card drag */
+.card-swap-container * {
+  user-select: none;
+}
+
+/* React Flow controls – theme-aware */
+.react-flow__controls {
+  background: var(--bg-panel) !important;
+  border: 1px solid var(--border-light) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08) !important;
+  overflow: hidden;
+}
+.react-flow__controls-button {
+  background: var(--bg-panel) !important;
+  border-bottom: 1px solid var(--border-light) !important;
+  fill: var(--text-main) !important;
+  color: var(--text-main) !important;
+}
+.react-flow__controls-button:hover {
+  background: var(--bg-page) !important;
+}
+.react-flow__controls-button svg {
+  fill: var(--text-main) !important;
+}

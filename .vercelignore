@@ -1,0 +1,10 @@
+backend/
+notebooks/
+docs/
+Datasets Processing Outputs/
+*.md
+!README.md
+*.py
+__pycache__/
+venv/
+.venv/

@@ -1,0 +1,56 @@
+{
+  "sme_revenue": {
+    "seasonal_period": 7,
+    "alpha": 0.2,
+    "q_hat": 87046.060601,
+    "final_metrics": {
+      "mae": 7133.8087,
+      "rmse": 8756.6235,
+      "mape": 43.763,
+      "smape": 70.4561,
+      "coverage": 98.57,
+      "n_splits": 10
+    },
+    "hw_smape": 61.1344,
+    "ma_smape": 46.0663,
+    "lr_smape": 69.5315,
+    "hw_improvement_pct": -32.71,
+    "avg_trust_score": 54.06
+  },
+  "bank_transactions": {
+    "seasonal_period": 14,
+    "alpha": 0.05,
+    "q_hat": 11530.928309,
+    "final_metrics": {
+      "mae": 480.2004,
+      "rmse": 587.2933,
+      "mape": 7.7156,
+      "smape": 10.6784,
+      "coverage": 97.14,
+      "n_splits": 10
+    },
+    "hw_smape": 11.1015,
+    "ma_smape": 84.0462,
+    "lr_smape": 138.2365,
+    "hw_improvement_pct": 86.79,
+    "avg_trust_score": 0.0
+  },
+  "agri_prices": {
+    "seasonal_period": 8,
+    "alpha": 0.05,
+    "q_hat": 49.278035,
+    "final_metrics": {
+      "mae": 8.4395,
+      "rmse": 9.9546,
+      "mape": 19.5999,
+      "smape": 19.932,
+      "coverage": 100.0,
+      "n_splits": 10
+    },
+    "hw_smape": 52.1092,
+    "ma_smape": 40.535,
+    "lr_smape": 34.2342,
+    "hw_improvement_pct": -28.55,
+    "avg_trust_score": 64.57
+  }
+}
